@@ -1,0 +1,2 @@
+
+intervalo = range(10)
